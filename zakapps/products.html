@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+
+        <div class="left-top">
+            <span>USD</span>
+            <span>Stores</span>
+        </div>
+
+        <div class="right-top">
+            Login / Register
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            ABOKICHI
+        </div>
+
+        <ul class="nav-links">
+            <li>Shop</li>
+            <li>Our Story</li>
+            <li>Recipes</li>
+            <li>Contact</li>
+        </ul>
+
+        <div class="nav-icons">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+
+            <div class="cart-container">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- PRODUCTS BANNER -->
+
+    <section class="products-banner">
+
+        <h1>PRODUCTS</h1>
+
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section">
+
+        <!-- TOP -->
+        <div class="products-top">
+
+            <h2 class="products-title">Products (18)</h2>
+            <hr class="products-divider">
+
+            <!-- FILTER + SORT -->
+            <div class="filter-sort">
+
+                <!-- LEFT -->
+                <div class="left-controls">
+
+                    <button id="filterBtn">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                        Filter
+                    </button>
+                    
+                    <div class="view-icons">
+                        <i class="fa-solid fa-border-all"></i>
+                        <i class="fa-solid fa-list-ul"></i>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+                <div class="sort-box">
+
+                    <label>Sorty By:</label>
+
+                    <select id="sortPrice">
+
+                        <option value="default">Alphabetically, A-Z</option>
+                        <option value="low">Price Low to High</option>
+                        <option value="high">Price High to Low</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <hr class="products-divider">
+
+        </div>
+        <!-- FILTER PANEL -->
+
+<div id="filterPanel" class="filter-panel">
+
+    <!-- CATEGORY -->
+    <div class="filter-group">
+
+        <h3>Categories</h3>
+
+        <label>
+            <input type="checkbox" value="Chili Oil" class="category-filter">
+            Chili Oil
+        </label>
+
+        <label>
+            <input type="checkbox" value="Miso Soup" class="category-filter">
+            Miso Soup
+        </label>
+
+        <label>
+            <input type="checkbox" value="Instant Matcha" class="category-filter">
+            Instant Matcha
+        </label>
+
+    </div>
+
+    <!-- TYPE -->
+    <div class="filter-group">
+
+        <h3>Type</h3>
+
+        <label>
+            <input type="checkbox" value="Single Pack" class="type-filter">
+            Single Pack
+        </label>
+
+        <label>
+            <input type="checkbox" value="Multi Set" class="type-filter">
+            Multi Set
+        </label>
+
+    </div>
+
+    <!-- RATING -->
+    <div class="filter-group">
+
+        <h3>Rating</h3>
+
+        <label>
+            <input type="checkbox" value="5" class="rating-filter">
+            5 Stars
+        </label>
+
+        <label>
+            <input type="checkbox" value="4" class="rating-filter">
+            4 Stars
+        </label>
+
+    </div>
+
+</div>
+<!-- PRODUCT LIST -->
+        <div id="product-list" class="products-grid">
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="footer-links">
+
+            <div>
+                <h4>Links</h4>
+
+                <p>About Us</p>
+                <p>Contact Us</p>
+                <p>Customer Service</p>
+                <p>FAQs</p>
+            </div>
+
+            <div>
+                <h4>Information</h4>
+
+                <p>Terms of Service</p>
+                <p>Refund Policy</p>
+                <p>Press</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Abokichi
+        </div>
+
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/products.js"></script>
+
+</body>
+</html>

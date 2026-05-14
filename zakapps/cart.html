@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart – Abokichi</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="left-top">
+            <span>USD</span>
+            <span>Stores</span>
+        </div>
+        <div class="right-top">
+            Login / Register
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo" style="cursor:pointer" onclick="window.location.href='index.html'">
+            ABOKICHI
+        </div>
+
+        <ul class="nav-links">
+            <li onclick="window.location.href='index.html'">Shop</li>
+            <li>Our Story</li>
+            <li>Recipes</li>
+            <li>Contact</li>
+        </ul>
+
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <div class="cart-container">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CART BANNER -->
+    <section class="cart-banner">
+        <h1>YOUR CART</h1>
+    </section>
+
+    <!-- CART SECTION -->
+    <section class="cart-section">
+
+        <!-- EMPTY STATE -->
+        <div id="cart-empty" class="cart-empty">
+            <i class="fa-solid fa-bag-shopping cart-empty-icon"></i>
+            <h2>Your cart is empty</h2>
+            <p>Add some products to get started!</p>
+            <button onclick="window.location.href='products.html'" class="continue-btn">
+                Continue Shopping
+            </button>
+        </div>
+
+        <!-- CART TABLE -->
+        <table id="cart-table" class="cart-table">
+            <thead>
+                <tr class="cart-head-row">
+                    <th class="th-product">Product</th>
+                    <th class="th-price">Price</th>
+                    <th class="th-qty">Quantity</th>
+                    <th class="th-total">Total</th>
+                    <th class="th-remove"></th>
+                </tr>
+            </thead>
+            <tbody id="cart-body">
+            </tbody>
+        </table>
+
+        <!-- ORDER SUMMARY -->
+        <div id="cart-summary" class="cart-summary">
+
+            <div class="summary-box">
+                <h3 class="summary-title">Order Summary</h3>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal-value">$0.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="shipping-value">$5.99</span>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row summary-total-row">
+                    <span>Total</span>
+                    <span id="grand-total-value">$0.00</span>
+                </div>
+
+                <p class="shipping-note">
+                    <i class="fa-solid fa-truck"></i>
+                    Free shipping on orders $54+
+                </p>
+
+                <button id="buy-now-btn" class="buy-now-btn">
+                    <i class="fa-solid fa-lock"></i>
+                    BUY NOW
+                </button>
+
+                <button onclick="window.location.href='products.html'" class="continue-shopping-btn">
+                    ← Continue Shopping
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-links">
+            <div>
+                <h4>Links</h4>
+                <p>About Us</p>
+                <p>Contact Us</p>
+                <p>Customer Service</p>
+                <p>FAQs</p>
+            </div>
+            <div>
+                <h4>Information</h4>
+                <p>Terms of Service</p>
+                <p>Refund Policy</p>
+                <p>Press</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Abokichi
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>
